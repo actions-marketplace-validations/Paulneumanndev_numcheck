@@ -84,7 +84,7 @@ Each model gets counts per result and an `unsupported_rate` (figures without a s
 ### GitHub Action
 
 ```yaml
-- uses: Paulneumanndev/numcheck@v0.1.0
+- uses: Paulneumanndev/numcheck@v0.1.2
   with:
     draft: content/article.md
     sources: |
@@ -98,7 +98,8 @@ The result table lands in the job summary.
 - It checks that a value exists in the sources, not that it is used for the right thing. "1,248 employees" passes if 1,248 appears anywhere, even as a number of customers. The context shown next to each match is there so a person can check that.
 - Derived figures fail: if the text says "up 8%" and the source only has both raw values, numcheck reports no source.
 - Numbers written as words ("twelve") are not read.
-- Pairs well with [misquote](https://github.com/Paulneumanndev/misquote), which does the same for quotations.
+- Pairs well with [misquote](https://github.com/Paulneumanndev/misquote), which does the same for quotations, and [datecheck](https://github.com/Paulneumanndev/datecheck) for weekdays and dates.
+- To let an AI assistant run these checks on its own draft, use the MCP server [factcheck-mcp](https://github.com/Paulneumanndev/factcheck-mcp).
 
 ## Tests
 
